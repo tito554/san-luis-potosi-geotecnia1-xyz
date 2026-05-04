@@ -1,0 +1,51 @@
+# Geotecnia1 — San Luis Potosi
+
+> Geotechnical engineering services in San Luis Potosi, México.
+
+## Services
+- [Aislacion Sismica](https://san-luis-potosi.geotecnia1.xyz/aislacion-sismica/)
+- [Anclajes](https://san-luis-potosi.geotecnia1.xyz/anclajes/)
+- [Calicatas](https://san-luis-potosi.geotecnia1.xyz/calicatas/)
+- [Cbr Vial](https://san-luis-potosi.geotecnia1.xyz/cbr-vial/)
+- [Cimentaciones](https://san-luis-potosi.geotecnia1.xyz/cimentaciones/)
+- [Columnas Grava](https://san-luis-potosi.geotecnia1.xyz/columnas-grava/)
+- [Densidad Cono Arena](https://san-luis-potosi.geotecnia1.xyz/densidad-cono-arena/)
+- [Ensayo Cpt](https://san-luis-potosi.geotecnia1.xyz/ensayo-cpt/)
+- [Ensayos Proctor](https://san-luis-potosi.geotecnia1.xyz/ensayos-proctor/)
+- [Estabilidad Taludes](https://san-luis-potosi.geotecnia1.xyz/estabilidad-taludes/)
+- [Excavaciones Profundas](https://san-luis-potosi.geotecnia1.xyz/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://san-luis-potosi.geotecnia1.xyz/excavaciones-subterraneo/)
+- [Exploracion](https://san-luis-potosi.geotecnia1.xyz/exploracion/)
+- [Geotecnia Vial](https://san-luis-potosi.geotecnia1.xyz/geotecnia-vial/)
+- [Granulometria](https://san-luis-potosi.geotecnia1.xyz/granulometria/)
+- [Inyecciones](https://san-luis-potosi.geotecnia1.xyz/inyecciones/)
+- [Laboratorio In Situ](https://san-luis-potosi.geotecnia1.xyz/laboratorio-in-situ/)
+- [Laboratorio Lab](https://san-luis-potosi.geotecnia1.xyz/laboratorio-lab/)
+- [Licuefaccion](https://san-luis-potosi.geotecnia1.xyz/licuefaccion/)
+- [Limites Atterberg](https://san-luis-potosi.geotecnia1.xyz/limites-atterberg/)
+- [Losas Fundacion](https://san-luis-potosi.geotecnia1.xyz/losas-fundacion/)
+- [Masw](https://san-luis-potosi.geotecnia1.xyz/masw/)
+- [Mejoramiento](https://san-luis-potosi.geotecnia1.xyz/mejoramiento/)
+- [Microzonificacion Sismica](https://san-luis-potosi.geotecnia1.xyz/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://san-luis-potosi.geotecnia1.xyz/monitoreo-excavaciones/)
+- [Muros Contencion](https://san-luis-potosi.geotecnia1.xyz/muros-contencion/)
+- [Pavimento Flexible](https://san-luis-potosi.geotecnia1.xyz/pavimento-flexible/)
+- [Pavimento Rigido](https://san-luis-potosi.geotecnia1.xyz/pavimento-rigido/)
+- [Permeabilidad In Situ](https://san-luis-potosi.geotecnia1.xyz/permeabilidad-in-situ/)
+- [Pilotes](https://san-luis-potosi.geotecnia1.xyz/pilotes/)
+- [Refraccion Sismica](https://san-luis-potosi.geotecnia1.xyz/refraccion-sismica/)
+- [Resistividad](https://san-luis-potosi.geotecnia1.xyz/resistividad/)
+- [Sismica](https://san-luis-potosi.geotecnia1.xyz/sismica/)
+- [Sondajes Spt](https://san-luis-potosi.geotecnia1.xyz/sondajes-spt/)
+- [Taludes](https://san-luis-potosi.geotecnia1.xyz/taludes/)
+- [Triaxial](https://san-luis-potosi.geotecnia1.xyz/triaxial/)
+- [Tuneles Suelo Blando](https://san-luis-potosi.geotecnia1.xyz/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://san-luis-potosi.geotecnia1.xyz/vibrocompactacion/)
+- [Zapatas](https://san-luis-potosi.geotecnia1.xyz/zapatas/)
+
+## Contact
+- Website: https://san-luis-potosi.geotecnia1.xyz/
+
+## About
+This site provides geotechnical engineering services in San Luis Potosi, México.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
